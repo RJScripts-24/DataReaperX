@@ -26,6 +26,8 @@
 
 Data brokers are silently collecting, packaging, and selling your personal data faster than you can track it. DataReaper transforms fragmented public data into a unified identity graph, then weaponizes it to systematically eliminate your digital footprint from data broker databases.
 
+Video Demo: https://www.youtube.com/watch?v=up5JDgL7-ps
+
 ### 🎯 Key Capabilities
 
 - **🔍 Comprehensive OSINT Scanning**: Continuously scan 100+ platforms and data broker sites using advanced reconnaissance techniques
